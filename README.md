@@ -1,4 +1,8 @@
+
+
 # hackerearth-solutions
+
+This repository contains solutions to HackerEarth practice problems implemented in Java, C++, C#, and PHP.
 
 ## Problems / Solutions
 
